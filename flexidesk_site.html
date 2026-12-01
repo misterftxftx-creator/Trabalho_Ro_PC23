@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlexiDesk | Seu espaço, do seu jeito</title>
+<style>
+:root{--ink:#202b45;--blue:#4b63c7;--sky:#e7edff;--yellow:#ffd66e;--paper:#fbfaf7;--muted:#68718a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,sans-serif}
+.wrap{width:min(1120px,90%);margin:auto}a{text-decoration:none;color:inherit}
+header{height:82px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:1.4rem;font-weight:900;letter-spacing:-1px}.logo span{color:var(--blue)}
+nav{display:flex;gap:27px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--blue)}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;padding:65px 0 85px}
+.pill{display:inline-block;border-radius:30px;background:var(--sky);color:var(--blue);font-size:.77rem;font-weight:800;letter-spacing:1px;padding:9px 14px;text-transform:uppercase}
+h1{font-size:clamp(2.8rem,6vw,5.1rem);line-height:.99;letter-spacing:-4px;margin:22px 0}h1 span{color:var(--blue)}
+.lead{font-size:1.1rem;line-height:1.75;color:var(--muted);max-width:520px}.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;background:var(--blue);color:white;padding:15px 22px;border-radius:12px;font-weight:800;box-shadow:0 9px 22px #4b63c733}.btn:hover{transform:translateY(-2px)}.textlink{color:var(--blue);font-weight:800;padding:12px}
+.art{height:440px;background:linear-gradient(145deg,#e7edff,#dce6ff);border-radius:32px;position:relative;display:grid;place-items:center;overflow:hidden}
+.orb{position:absolute;width:290px;height:290px;border-radius:50%;background:#ffffff80;right:-50px;top:-75px}
+.desk{position:relative;width:290px;height:185px;background:linear-gradient(145deg,#7186e2,#465bb9);border-radius:18px;transform:perspective(500px) rotateX(13deg) rotateZ(-8deg);box-shadow:0 30px 35px #283a8540;border:7px solid #fff}
+.desk:before{content:"";position:absolute;left:20px;right:20px;top:18px;height:105px;border-radius:8px;background:#f8f7f1;box-shadow:inset 0 0 0 2px #d9dced}
+.desk:after{content:"IDEIAS DE HOJE  |  □ Criar  |  □ Organizar  |  □ Fazer acontecer";position:absolute;top:48px;left:30px;right:20px;font-size:11px;color:#465bb9;font-weight:800}
+.pocket{position:absolute;width:82px;height:75px;right:35px;bottom:-28px;background:var(--yellow);border:5px solid white;border-radius:12px;transform:rotate(9deg);box-shadow:0 10px 18px #283a8525}
+.phone{position:absolute;width:48px;height:78px;right:58px;top:-35px;background:#26304a;border:4px solid white;border-radius:9px;transform:rotate(8deg)}
+.pen{position:absolute;width:12px;height:112px;left:35px;top:-35px;background:#ffd66e;border:3px solid white;border-radius:9px;transform:rotate(18deg)}
+.star{position:absolute;color:var(--blue);font-size:2rem}.star.a{left:13%;top:22%}.star.b{right:15%;bottom:20%;font-size:1.4rem}
+section{padding:70px 0}.heading{text-align:center;max-width:660px;margin:0 auto 38px}.heading h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.5px;margin:13px 0}.heading p{color:var(--muted);line-height:1.7}
+.cards,.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;padding:27px;border:1px solid #e8eaf1;border-radius:20px}.ico{font-size:2rem}.card h3{margin:14px 0 9px}.card p,.step p{margin:0;color:var(--muted);line-height:1.65}
+.step{padding:25px;border-radius:18px;background:#f0f2fb}.num{font-weight:900;color:var(--blue);font-size:1.8rem}
+.callout{background:var(--ink);color:white;border-radius:28px;padding:46px;display:flex;align-items:center;justify-content:space-between;gap:25px}.callout p{color:#d9deee;line-height:1.7;max-width:590px}.callout .btn{background:var(--yellow);color:var(--ink);box-shadow:none;white-space:nowrap}
+footer{padding:30px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:.9rem}
+@media(max-width:760px){nav{gap:13px;font-size:.82rem}.hero{grid-template-columns:1fr;padding:38px 0 55px}.art{height:350px}.cards,.steps{grid-template-columns:1fr}.callout{display:block;padding:32px}.callout .btn{margin-top:10px}h1{letter-spacing:-2.5px}}
+@media(max-width:430px){header{height:auto;padding:20px 0;align-items:flex-start;flex-direction:column;gap:14px}nav{width:100%;justify-content:space-between}}
+</style></head><body><div class="wrap">
+<header><a class="logo" href="#">Flexi<span>Desk</span> ✦</a><nav><a href="#produto">O produto</a><a href="#vantagens">Vantagens</a><a href="#uso">Como funciona</a></nav></header>
+<main><section class="hero" id="produto"><div><span class="pill">Uma ideia que vira espaço</span><h1>Seu espaço. <span>Seu jeito.</span></h1>
+<p class="lead">Apresentamos a FlexiDesk: uma estação de organização dobrável que se transforma em uma mini mesa de apoio. Guarde seus materiais, apoie o celular e abra espaço para suas próximas ideias.</p>
+<div class="actions"><a class="btn" href="#vantagens">Conheça a FlexiDesk</a><a class="textlink" href="#uso">Como funciona ↓</a></div></div>
+<div class="art" role="img" aria-label="Ilustração conceitual da estação dobrável FlexiDesk"><div class="orb"></div><span class="star a">✦</span><span class="star b">✧</span><div class="desk"><div class="phone"></div><div class="pen"></div><div class="pocket"></div></div></div></section>
+<section id="vantagens"><div class="heading"><span class="pill">Tudo no seu lugar</span><h2>Menos bagunça. Mais espaço para criar.</h2><p>Uma solução conceitual para quem estuda, desenha, planeja ou precisa de um cantinho organizado.</p></div>
+<div class="cards"><article class="card"><div class="ico">🧩</div><h3>Compartimentos ajustáveis</h3><p>Organize canetas, cadernos pequenos, fones e outros acessórios do seu jeito.</p></article>
+<article class="card"><div class="ico">📱</div><h3>Suporte integrado</h3><p>Um apoio dobrável para deixar o celular visível durante videoaulas ou chamadas.</p></article>
+<article class="card"><div class="ico">🪄</div><h3>Abre e transforma</h3><p>Quando aberta, vira uma pequena superfície de apoio. Depois, é só dobrar e guardar.</p></article></div></section>
+<section id="uso"><div class="heading"><span class="pill">Simples assim</span><h2>Três passos para transformar sua rotina.</h2></div>
+<div class="steps"><div class="step"><div class="num">01</div><h3>Abra</h3><p>Desdobre a FlexiDesk sobre uma superfície firme.</p></div><div class="step"><div class="num">02</div><h3>Organize</h3><p>Ajuste os espaços e coloque seus materiais nos compartimentos.</p></div><div class="step"><div class="num">03</div><h3>Crie</h3><p>Use a mini mesa de apoio e deixe suas ideias fluírem.</p></div></div></section>
+<section><div class="callout"><div><span class="pill">FlexiDesk</span><h2 style="font-size:clamp(2rem,4vw,3rem);letter-spacing:-1.5px;margin:14px 0 8px">Organize o espaço. Libere as ideias.</h2><p>FlexiDesk: uma proposta de produto pensada para acompanhar sua criatividade onde ela aparecer.</p></div><a class="btn" href="#produto">Voltar ao início ↑</a></div></section></main>
+<footer><strong>FlexiDesk ✦</strong><span>Conceito fictício criado para projeto escolar de comunicação de marketing • 2026</span></footer>
+</div></body></html>
